@@ -5,9 +5,14 @@ authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.snow-oracle]
+path = "contracts/snow-oracle.clar"
+
+[contracts.melt-timing]
+path = "contracts/melt-timing.clar"
+
+[contracts.hydro-payouts]
+path = "contracts/hydro-payouts.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
